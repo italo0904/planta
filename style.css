@@ -1,0 +1,127 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2eee9;
+    margin: 20px;
+    color: #333;
+}
+
+h1 {
+    color: #754c35;
+}
+
+.planta {
+    position: relative;
+    width: 600px;
+    max-width: 100%;
+}
+
+.planta img {
+    width: 100%;
+    display: block;
+}
+
+/* Quadrados clicáveis */
+
+.comodo {
+    position: absolute;
+    display: block;
+    background-color: transparent;
+    border: 2px solid transparent;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.comodo:hover {
+    background-color: rgba(200, 150, 110, 0.35);
+    border: 2px solid #8b5e3c;
+}
+
+/* Posição dos cômodos */
+
+.recepcao {
+    left: 21%;
+    top: 9%;
+    width: 10%;
+    height: 12%;
+}
+
+.espera {
+    left: 12%;
+    top: 20%;
+    width: 18%;
+    height: 29%;
+}
+
+.armarios {
+    left: 32%;
+    top: 18%;
+    width: 17%;
+    height: 28%;
+}
+
+.reuniao {
+    left: 52%;
+    top: 18%;
+    width: 17%;
+    height: 24%;
+}
+
+.copa {
+    left: 32%;
+    top: 38%;
+    width: 17%;
+    height: 20%;
+}
+
+.escritorio {
+    left: 68%;
+    top: 18%;
+    width: 20%;
+    height: 35%;
+}
+
+.individual {
+    left: 75%;
+    top: 40%;
+    width: 16%;
+    height: 15%;
+}
+
+.compartilhada {
+    left: 30%;
+    top: 70%;
+    width: 25%;
+    height: 25%;
+}
+
+.quarto {
+    left: 36%;
+    top: 13%;
+    width: 15%;
+    height: 25%;
+}
+
+/* Informações dos cômodos */
+
+.informacoes {
+    margin-top: 25px;
+}
+
+.info {
+    display: none;
+    background-color: white;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+    max-width: 560px;
+    border-left: 5px solid #a87550;
+}
+
+.info:target {
+    display: block;
+}
+
+.info h2 {
+    color: #754c35;
+}
